@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Background circle with green color -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M12,12m-10,0a10,10 0,1,0 20,0a10,10 0,1,0 -20,0"/>
+    
+    <!-- Chef's hat shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,8h10c0.55,0 1,-0.45 1,-1V6c0,-0.55 -0.45,-1 -1,-1H7C6.45,5 6,5.45 6,6v1c0,0.55 0.45,1 1,1z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,9h12v1c0,0.55 -0.45,1 -1,1h-1v2h-2v-2H10v2H8v-2H7c-0.55,0 -1,-0.45 -1,-1V9z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,6h8c0.55,0 1,-0.45 1,-1V4c0,-0.55 -0.45,-1 -1,-1H8C7.45,3 7,3.45 7,4v1C7,5.55 7.45,6 8,6z"/>
+    
+    <!-- Letter C in the hat -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M10,4.5h2c0.28,0 0.5,-0.22 0.5,-0.5S12.28,3.5 12,3.5h-2c-0.28,0 -0.5,0.22 -0.5,0.5S9.72,4.5 10,4.5z"/>
+</vector>
