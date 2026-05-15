@@ -98,8 +98,21 @@ public class MainActivity extends AppCompatActivity {
         fabAdd.setOnClickListener(v ->
                 startActivity(new Intent(this, AddRecipeActivity.class)));
 
+        populateAvatars();
         loadForTab();
     }
+
+    private void populateAvatars() {
+        android.widget.LinearLayout llAvatars = findViewById(R.id.llAvatars);
+        String[] names = {"Alice", "Bob", "Charlie", "David", "Eve", "Frank"};
+        for (String name : names) {
+            View view = getLayoutInflater().inflate(R.layout.item_avatar, llAvatars, false);
+            TextView tvName = view.findViewById(R.id.tvAvatarName);
+            tvName.setText(name);
+            llAvatars.addView(view);
+        }
+    }
+
 
     @Override
     protected void onResume() {

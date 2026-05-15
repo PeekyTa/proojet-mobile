@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Minimalist spoon design -->
+    <path
+        android:fillColor="@color/colorPrimary"
+        android:pathData="M60,20C42.33,20 28,34.33 28,52C28,65.5 37.5,77 50,80.5V95C50,97.76 52.24,100 55,100H65C67.76,100 70,97.76 70,95V80.5C82.5,77 92,65.5 92,52C92,34.33 77.67,20 60,20ZM60,72C48.95,72 40,63.05 40,52C40,40.95 48.95,32 60,32C71.05,32 80,40.95 80,52C80,63.05 71.05,72 60,72Z" />
+    <path
+        android:fillColor="@color/colorAccent"
+        android:pathData="M60,38C53.37,38 48,43.37 48,50C48,56.63 53.37,62 60,62C66.63,62 72,56.63 72,50C72,43.37 66.63,38 60,38ZM60,58C55.58,58 52,54.42 52,50C52,45.58 55.58,42 60,42C64.42,42 68,45.58 68,50C68,54.42 64.42,58 60,58Z" />
+</vector>

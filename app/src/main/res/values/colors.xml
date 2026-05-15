@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#4CAF50</color>
-    <color name="colorPrimaryDark">#388E3C</color>
-    <color name="colorAccent">#8BC34A</color>
-    <color name="colorBackground">#F5F5F0</color>
-    <color name="colorText">#1A1A1A</color>
-    <color name="colorTextSecondary">#888888</color>
+    <!-- Neutral Minimal Palette -->
+    <color name="colorPrimary">#2C2C2C</color>
+    <color name="colorPrimaryDark">#1A1A1A</color>
+    <color name="colorAccent">#4A90E2</color>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorText">#2C2C2C</color>
+    <color name="colorTextSecondary">#757575</color>
     <color name="colorDivider">#E0E0E0</color>
-    <color name="colorDanger">#E53935</color>
+    <color name="colorDanger">#EF5350</color>
     <color name="colorCardBg">#FFFFFF</color>
+    <color name="colorSurface">#FAFAFA</color>
+    
+    <!-- Additional neutral colors -->
+    <color name="colorLightGrey">#F0F0F0</color>
+    <color name="colorCharcoal">#2C2C2C</color>
+    <color name="colorSoftAccent">#5BA3F5</color>
+    <color name="colorShadow">#1A000000</color>
 </resources>

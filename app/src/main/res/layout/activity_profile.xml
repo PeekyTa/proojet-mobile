@@ -16,27 +16,27 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:gravity="center"
-            android:padding="24dp"
+            android:padding="32dp"
             android:background="@android:color/white"
-            android:layout_marginBottom="16dp">
+            android:layout_marginBottom="24dp">
 
             <TextView
-                android:layout_width="80dp"
-                android:layout_height="80dp"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
                 android:id="@+id/tvAvatar"
                 android:gravity="center"
-                android:textSize="32sp"
+                android:textSize="40sp"
                 android:textColor="@android:color/white"
                 android:background="@drawable/bg_avatar"
                 android:text="?"
-                android:layout_marginBottom="12dp" />
+                android:layout_marginBottom="16dp" />
 
             <TextView
                 android:id="@+id/tvUsername"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textSize="22sp"
-                android:textStyle="bold"
+                android:textSize="26sp"
+                android:fontFamily="sans-serif-black"
                 android:textColor="@color/colorText" />
 
             <TextView
@@ -110,10 +110,11 @@
         <Button
             android:id="@+id/btnLogout"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="56dp"
             android:text="Se déconnecter"
-            android:padding="14dp"
-            android:backgroundTint="@color/colorDanger" />
+            app:cornerRadius="28dp"
+            android:backgroundTint="@color/colorDanger"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
 
     </LinearLayout>
 </ScrollView>
